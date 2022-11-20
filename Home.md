@@ -12,7 +12,7 @@ Here is a wiki for the lab automation community, spun off from the [labautomatio
     * [Importing and Exporting Libraries](https://download.hamiltonsupport.com/wl/?id=VQY0XAzTfcT7KY29A1YJtZVFwZ7GMOO2&path=Hamilton%20Guides%2FQuick%20Guides%2FQuickGuide_ExportImport_Instructions_v1.pdf&mode=grid)
     * [Fixing Syntax](https://download.hamiltonsupport.com/wl/?id=VQY0XAzTfcT7KY29A1YJtZVFwZ7GMOO2&path=Hamilton%20Guides%2FQuick%20Guides%2FQuickGuide_FixingSyntaxErrorsASWLibraries_v1.pdf&mode=grid)
     * [Prepare Vector Database](https://download.hamiltonsupport.com/wl/?id=VQY0XAzTfcT7KY29A1YJtZVFwZ7GMOO2&path=Hamilton%20Guides%2FQuick%20Guides%2FQuickGuide_PrepareVectorDatabase_v1.pdf&mode=grid)
-    * [Prepare Vector Database](https://download.hamiltonsupport.com/wl/?id=VQY0XAzTfcT7KY29A1YJtZVFwZ7GMOO2&path=Hamilton%20Guides%2FQuick%20Guides%2FQuickGuide_SQLandVenusUninstallation_v1.pdf&mode=grid&download=1)
+    * [SQL and Venus installation](https://download.hamiltonsupport.com/wl/?id=VQY0XAzTfcT7KY29A1YJtZVFwZ7GMOO2&path=Hamilton%20Guides%2FQuick%20Guides%2FQuickGuide_SQLandVenusUninstallation_v1.pdf&mode=grid&download=1)
 
 
 * [GUIs](https://download.hamiltonsupport.com/wl/?id=VQY0XAzTfcT7KY29A1YJtZVFwZ7GMOO2&path=Hamilton%20GUIs%20and%20Tools&mode=grid)
