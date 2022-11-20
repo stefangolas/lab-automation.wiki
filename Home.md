@@ -9,7 +9,7 @@ List of automated scientific platforms:
 * Robotic Cell Culture (Mammalian)
   * Automated hiPSC culture for 3D live cell microscopy
 * Perfusion Cell Culture
-* 3D Printed Cell Culture
+* Bioprinting
  
 
 ## Hamilton
