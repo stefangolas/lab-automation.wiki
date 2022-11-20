@@ -34,3 +34,4 @@ Jubilee is an extensible multi-tool motion platform capable of running G-code fo
 ### [Squid Imaging](https://squid-imaging.org/)
 Squid provides a full suite of hardware and software components for rapidly configuring high-performance microscopes tailored to users' applications with reduced cost, effort and turnaround time.
 ### [Microscope Cockpit](https://github.com/MicronOxford/cockpit)
+Cockpit is a microscope graphical user interface. It is a flexible and easy to extend platform aimed at life scientists using bespoke microscopes. 
