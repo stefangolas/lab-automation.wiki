@@ -12,7 +12,7 @@ List of automated scientific platforms:
 * Perfusion Cell Culture
   * Stem Cell
   * Microplate
-* Bioprinting
+* [Bioprinting](/Bioprinting)
 * Molecular Assays
   * ELISA
  
