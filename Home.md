@@ -5,6 +5,7 @@ Here is a wiki for the lab automation community, spun off from the [labautomatio
 List of automated scientific platforms:
 * Directed Evolution
   * PRANCE
+  * 
 * Mammalian Cell Culture
   * Allen Institute Microscopy
 
