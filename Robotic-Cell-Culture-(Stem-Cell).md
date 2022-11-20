@@ -5,3 +5,5 @@ Equipment:
 * ZEUS pipetting module (Hamilton)
 * LSM 710 Confocal microscope (Zeiss)
 * Custom gantry robot (Festo)
+
+[Automated hiPSC culture and sample preparation for 3D live cell microscopy](https://www.biorxiv.org/content/10.1101/2020.12.18.423371v1)
