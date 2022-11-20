@@ -8,7 +8,7 @@ List of automated scientific platforms:
   * eVOLVER
 * Robotic Cell Culture (Mammalian)
   * Automated hiPSC culture for 3D live cell microscopy
-* Perfusion Bioreactor
+* Perfusion Bioreactors
  
 
 ## Hamilton
