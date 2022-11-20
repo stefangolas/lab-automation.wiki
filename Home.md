@@ -7,7 +7,7 @@ List of automated platforms and processes:
   * PRANCE
   * eVOLVER
 * Robotic Cell Culture
-  * Stem Cell
+  * [[Robotic Cell Culture (Stem Cell)]]
 * [[Perfusion Cell Culture]]
   * Stem Cell
   * Microplate
