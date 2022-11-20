@@ -1,6 +1,6 @@
 ## Scientific Publications
 
-### Automated microuidic cell culture of stem cell derived dopaminergic neurons in Parkinson’s disease
+### Automated microfluidic cell culture of stem cell derived dopaminergic neurons in Parkinson’s disease
 [Link](https://www.biorxiv.org/content/10.1101/209957v1.full)
 
 Equipment:
@@ -9,4 +9,10 @@ Equipment:
 * Custom gantry robot (Festo)
 
 ### Automated hiPSC culture and sample preparation for 3D live cell microscopy
+
+Equipment:
+* Microlab STAR (Hamilton)
+* Imaging Cytometer (Celigo)
+* Cytomats 24 and 6000 (ThermoFisher)
+
 [Link](https://www.biorxiv.org/content/10.1101/2020.12.18.423371v1)
