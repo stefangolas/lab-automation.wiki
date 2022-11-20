@@ -13,6 +13,7 @@ List of automated scientific platforms:
   * Stem Cell
   * Microplate
 * [[Bioprinting]]
+* Microscopy
 * Molecular Assays
   * ELISA
  
