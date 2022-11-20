@@ -2,7 +2,7 @@
 
 Here is a wiki for the lab automation community, spun off from the [labautomation.io](https://forums.pylabrobot.org/) forum.
 
-List of automated scientific platforms:
+List of automated platforms and processes:
 * Directed Evolution
   * PRANCE
   * eVOLVER
