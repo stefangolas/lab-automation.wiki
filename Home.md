@@ -22,3 +22,8 @@ Here is a wiki for the lab automation community, spun off from the [labautomatio
 
 ## Opentrons
 ### [Opentrons Github Repo](https://github.com/Opentrons/opentrons)
+
+## DIY Projects
+### Liquid Handlers
+#### [Duet3D](https://docs.duet3d.com/)
+
