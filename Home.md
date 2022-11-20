@@ -15,6 +15,8 @@ List of automated scientific platforms:
 * Microscopy
 * Molecular Assays
   * ELISA
+  * DNA Purification
+  * Sequencing preparation
  
 # External Resources
 ## Hamilton
