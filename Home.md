@@ -55,3 +55,5 @@ Squid provides a full suite of hardware and software components for rapidly conf
 Cockpit is a microscope graphical user interface. It is a flexible and easy to extend platform aimed at life scientists using bespoke microscopes. 
 ### [Picroscope](https://www.biorxiv.org/content/10.1101/2021.05.17.443454v2)
 Picroscope is the first low cost system for simultaneous longitudinal biological imaging made primarily using off-the-shelf and 3D-printed materials. The Picroscope is compatible with standard 24-well cell culture plates and captures 3D z-stack image data.
+
+## Microfluidics and pumps
