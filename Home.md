@@ -6,8 +6,9 @@ List of automated scientific platforms:
 * Directed Evolution
   * PRANCE
   * eVOLVER
-* Robotic Cell Culture (Mammalian)
-  * Automated hiPSC culture for 3D live cell microscopy
+* Robotic Cell Culture
+  * Stem Cell
+    * Automated hiPSC culture for 3D live cell microscopy
 * Perfusion Cell Culture
 * Bioprinting
  
