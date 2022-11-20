@@ -3,3 +3,4 @@
 
 Equipment:
 * ZEUS pipetting module (Hamilton)
+* Confocal microscope (Zeiss LSM 710)
