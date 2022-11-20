@@ -7,8 +7,7 @@ List of automated scientific platforms:
   * PRANCE
   * eVOLVER
 * Mammalian Cell Culture
-  * Automated hiPSC culture and sample preparation for 3D live
-cell microscopy
+  * Automated hiPSC culture for 3D live cell microscopy
 
 ## Hamilton
 ### [Hamilton Resources](https://download.hamiltonsupport.com/wl/?id=VQY0XAzTfcT7KY29A1YJtZVFwZ7GMOO2&mode=grid)
