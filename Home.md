@@ -8,7 +8,7 @@ Here is a wiki for the lab automation community, spun off from the [labautomatio
   * [Liquid Handling Reference Guide](https://download.hamiltonsupport.com/wl/?id=VQY0XAzTfcT7KY29A1YJtZVFwZ7GMOO2&path=Hamilton%20Guides%2FeBook_Liquid%20Handling%20Reference%20Guide_Revision2_Final.pdf&mode=grid)
   * [SQL Guide](https://download.hamiltonsupport.com/wl/?id=VQY0XAzTfcT7KY29A1YJtZVFwZ7GMOO2&path=Hamilton%20Guides%2FSQL%20Server%20Database%20Manual%20Installation%20v1.pdf&mode=grid)
   * [VENUS 4 Programmers Manual](https://download.hamiltonsupport.com/wl/?id=VQY0XAzTfcT7KY29A1YJtZVFwZ7GMOO2&path=Hamilton%20Guides%2FVENUS%20four%20Programmers%20Manual.pdf&mode=grid&download=1)
-  * Quick Guides
+  * **Quick Guides**
     * [VENUS 4 Programmers Manual](https://download.hamiltonsupport.com/wl/?id=VQY0XAzTfcT7KY29A1YJtZVFwZ7GMOO2&path=Hamilton%20Guides%2FQuick%20Guides%2FQuickGuide_ExportImport_Instructions_v1.pdf&mode=grid&download=1)
     * [VENUS 4 Programmers Manual](https://download.hamiltonsupport.com/wl/?id=VQY0XAzTfcT7KY29A1YJtZVFwZ7GMOO2&path=Hamilton%20Guides%2FVENUS%20four%20Programmers%20Manual.pdf&mode=grid&download=1)
     * [VENUS 4 Programmers Manual](https://download.hamiltonsupport.com/wl/?id=VQY0XAzTfcT7KY29A1YJtZVFwZ7GMOO2&path=Hamilton%20Guides%2FVENUS%20four%20Programmers%20Manual.pdf&mode=grid&download=1)
