@@ -3,4 +3,5 @@
 
 Equipment:
 * ZEUS pipetting module (Hamilton)
-* Confocal microscope (Zeiss LSM 710)
+* LSM 710 Confocal microscope (Zeiss)
+* Custom gantry robot (Festo)
