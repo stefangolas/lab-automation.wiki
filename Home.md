@@ -23,9 +23,11 @@ Here is a wiki for the lab automation community, spun off from the [labautomatio
 ## Opentrons
 ### [Opentrons Github Repo](https://github.com/Opentrons/opentrons)
 
-## DIY
+## DIY Automation
 ### [Duet3D](https://docs.duet3d.com/)
 Duet3D designs hardware, firmware and software for 3d printers, CNC machines and a lot more.
 
 ### [Jubilee3D](https://jubilee3d.com/index.php?title=Main_Page)
 Jubilee is an extensible multi-tool motion platform capable of running G-code for low force automation applications.
+
+## Microscopy
