@@ -1,6 +1,6 @@
 # Lab Automation Wiki
 
-Here is a wiki for the lab automation community, spun off from the [labautomation.io](labautomation.io) forum.
+Here is a wiki for the lab automation community, spun off from the [labautomation.io](https://forums.pylabrobot.org/) forum.
 
 List of automated scientific platforms:
 * Directed Evolution
