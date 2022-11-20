@@ -9,10 +9,10 @@ List of automated scientific platforms:
 * Robotic Cell Culture
   * Stem Cell
     * Automated hiPSC culture for 3D live cell microscopy
-* Perfusion Cell Culture
+* [[Perfusion Cell Culture]]
   * Stem Cell
   * Microplate
-* [Bioprinting](/Bioprinting)
+* [[Bioprinting]]
 * Molecular Assays
   * ELISA
  
