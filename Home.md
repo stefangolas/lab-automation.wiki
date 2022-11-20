@@ -2,7 +2,6 @@
 
 Here is a wiki for the lab automation community, spun off from the [labautomation.io](labautomation.io) forum.
 
-## Scientific Platforms
 List of automated scientific platforms:
 * PRANCE
 * Allen Institute Microscopy
