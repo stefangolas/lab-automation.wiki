@@ -12,7 +12,7 @@ List of automated platforms and processes:
   * Stem Cell
   * Microplate
 * [[Bioprinting]]
-* Microscopy
+* [[Microscopy]]
 * Molecular Assays
   * ELISA
   * DNA Purification
