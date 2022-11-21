@@ -1,5 +1,8 @@
 ## Scientific Publications
 
+### StemCellDiscovery — A Robotic Laboratory for Small-Scale, High-Throughput Cell Production Including Deep Learning-Based Confluence Estimation
+[Link](https://www.mdpi.com/2227-9717/9/4/575)
+
 ### Automated microfluidic cell culture of stem cell derived dopaminergic neurons in Parkinson’s disease
 [Link](https://www.biorxiv.org/content/10.1101/209957v1.full)
 
