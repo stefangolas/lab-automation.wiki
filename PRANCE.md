@@ -57,7 +57,7 @@ The deck layout for PRANCE consists of the waffle+shaker, the CO-RE washer modul
 
 Refer to the \assets\deck.lay file in the relevant method folder for the exact configuration of deck components.
 
-![alt text](https://github.com/Golaszewski/PRANCE/blob/main/Extras/decklayout.svg)
+![alt text](https://github.com/StefanGolas/PRANCE/blob/main/Extras/decklayout.svg)
 
 
 ## Running PRANCE Scripts
